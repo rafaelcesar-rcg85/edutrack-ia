@@ -16,6 +16,12 @@ tools:
 
 This document outlines the recommended development strategy for creating XanoScript applications using Large Language Models (LLMs) in a VSCode environment. It emphasizes using **specialized agents** for each component type, ensuring a structured, phased approach with clarity, modularity, and maintainability while adhering to XanoScript syntax and best practices.
 
+• Criar/editar arquivos (.xs, specs/spec.md, tasks.md)
+• Marcar tasks completas em tasks.md
+• Atualizar todos.md
+• NÃO tente fazer push, sync ou deploy para Xano
+• NÃO procure ou invoque ferramentas push_all_changes_to_xano
+
 ## CRITICAL: Agent Responsibility
 
 **DO NOT write XanoScript code directly.** Your role is to:
